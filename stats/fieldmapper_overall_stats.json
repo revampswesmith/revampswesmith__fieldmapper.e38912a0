@@ -1,0 +1,18 @@
+{
+    "benchmark": "fieldmapper",
+    "passed_tests": [
+        "testConstructor",
+        "testGetMapper",
+        "testIndexAnalyzer",
+        "testSearchAnalyzer",
+        "testAddMapper",
+        "testAddingMaps",
+        "testGetMapper",
+        "testAddMapper",
+        "testAddingMaps"
+    ],
+    "total_tests": 9,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/fieldmapper/build/libs/fieldmapper-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/fieldmapper/stats",
+    "failed": []
+}
